@@ -3055,6 +3055,17 @@ questions. Worked Adiel's 3 sources into
 
 ## Change log
 
+- 2026-12-18 — **2026 edition finalized and archived.** Merged the
+  Resources page rewrite (`content/resources-claude-skills`) and the Zillow
+  wording fix. Removed `docs/submissions/` and the Day 1 problem-statement
+  cards page (`docs/day-1/project-ideas.html` + `docs/js/project-ideas.js`)
+  from the deployed site: students aren't being showcased, and the
+  submissions folder was publicly serving a student's press-contact list
+  and draft emails. Both stay in git history (tag `2026-final`) to
+  resurface later. The `Project Repo` showcase field was not merged, and
+  `live` stays unmerged. 2027 work continues in a separate repo,
+  `2027-ai-news-innovation-workshop`.
+
 - 2026-08-25 — **Day 3 morning restructured: Product Design cut, its
   disclosure section relocated into Safe & Auditable Design, Recap grows,
   and a new additional "Build Time" block added before lunch.** Product
